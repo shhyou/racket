@@ -1,7 +1,8 @@
 #lang racket/base
 (require setup/language-family)
 
-(provide get-family-name)
+(provide get-family-name
+         get-language-families)
 
 (define (get-family-name family
                          #:who [who #f])
